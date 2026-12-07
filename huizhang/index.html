@@ -1,1 +1,55 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CatTV 徽章预览</title><style>body{background:#14161b;color:#eee;font:16px system-ui;margin:24px}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}article{background:#252831;border-radius:12px;padding:16px;text-align:center}img{width:100%;height:65px;object-fit:contain}small{display:block;margin-top:12px;color:#bbb}</style><h1>CatTV 徽章预览</h1><p id="status">加载中…</p><main></main><script>fetch('./cattv.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(j=>{document.querySelector('#status').textContent=j.filters.length+' 条徽章规则 · 原始图片';for(const f of j.filters){const a=document.createElement('article'),im=document.createElement('img'),s=document.createElement('small');im.src=f.imageURL;im.alt=f.name;im.onerror=()=>{s.textContent=f.name+'（图片加载失败）'};s.textContent=f.name;a.append(im,s);document.querySelector('main').append(a)}}).catch(e=>document.querySelector('#status').textContent='加载失败：'+e)</script></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CatTV 徽章预览 · Classic</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#111318;color:#f2f3f5;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:26px max(18px,calc((100vw - 1180px)/2));background:linear-gradient(135deg,#20242d,#15171d);border-bottom:1px solid #30343d}
+h1{font-size:25px;margin:0 0 5px}p{margin:0;color:#aeb4bf}.meta{font-size:13px;margin-top:8px}
+nav{max-width:1180px;margin:18px auto 12px;padding:0 16px;display:flex;gap:8px;flex-wrap:wrap}
+button{background:#242832;color:#d9dde5;border:1px solid #383e4a;border-radius:999px;padding:8px 13px;cursor:pointer}button.active{background:#e7e9ed;color:#16181d;border-color:#e7e9ed}
+.toolbar{max-width:1180px;margin:0 auto 18px;padding:0 16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+input{flex:1;min-width:220px;background:#1c2028;color:#fff;border:1px solid #383e4a;border-radius:10px;padding:11px 13px;font:inherit}
+a{color:#d8dce5;text-decoration:none;border-bottom:1px solid #747b88}
+main{max-width:1180px;margin:0 auto;padding:0 16px 36px;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+article{min-height:120px;background:#1c2028;border:1px solid #2e333d;border-radius:12px;padding:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px}
+img{display:block;width:100%;height:58px;object-fit:contain}small{color:#c3c8d1;text-align:center;overflow-wrap:anywhere}.id{font-size:10px;color:#777f8c}
+#status{max-width:1180px;margin:0 auto 12px;padding:0 16px;color:#aeb4bf}
+</style>
+</head>
+<body>
+<header><h1>CatTV 徽章预览</h1><p>Classic 经典徽章库 · 透明 SVG · 电影厂牌、媒体规格与奖项系列</p><div class="meta" id="meta">正在加载最新配置…</div></header>
+<nav id="groups"></nav>
+<div class="toolbar"><input id="search" type="search" placeholder="搜索徽章名称 / ID / 关键词"><a href="./classic.json" target="_blank" rel="noopener">查看 classic.json</a></div>
+<div id="status"></div><main id="list"></main>
+<script>
+const state={filters:[],group:"all",query:""};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+fetch("./classic.json?v="+Date.now()).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(data=>{
+ state.filters=data.filters||[];
+ const counts=new Map();for(const f of state.filters)counts.set(f.groupId,(counts.get(f.groupId)||0)+1);
+ const groupNames=new Map((data.groups||[]).map(g=>[g.id,g.name||g.title||g.id]));
+ $("#meta").textContent=state.filters.length+" 条徽章规则 · "+counts.size+" 个分类 · 配置来源 classic.json";
+ const nav=$("#groups");
+ const add=(id,label,count)=>{const b=document.createElement("button");b.textContent=label+(count==null?"":" · "+count);b.dataset.id=id;if(id==="all")b.classList.add("active");b.onclick=()=>{state.group=id;nav.querySelectorAll("button").forEach(x=>x.classList.toggle("active",x===b));render()};nav.append(b)};
+ add("all","全部",state.filters.length);
+ for(const [id,count] of counts){add(id,groupNames.get(id)||id,count)}
+ render();
+}).catch(e=>{$("#meta").textContent="配置加载失败："+e.message});
+$("#search").addEventListener("input",e=>{state.query=e.target.value.trim().toLowerCase();render()});
+function render(){
+ const list=$("#list");list.replaceChildren();
+ const arr=state.filters.filter(f=>(state.group==="all"||f.groupId===state.group)&&(!state.query||[f.name,f.id,f.groupId,f.pattern].join(" ").toLowerCase().includes(state.query)));
+ $("#status").textContent="显示 "+arr.length+" / "+state.filters.length+" 个徽章";
+ for(const f of arr){
+  const card=document.createElement("article"),img=document.createElement("img"),name=document.createElement("small"),id=document.createElement("span");
+  img.loading="lazy";img.src=f.imageURL||"";img.alt=f.name||f.id;img.onerror=()=>{img.style.display="none";name.textContent=(f.name||f.id)+"（图片加载失败）"};
+  name.textContent=f.name||f.id;id.className="id";id.textContent=f.id||"";
+  card.append(img,name,id);list.append(card);
+ }
+}
+</script>
+</body></html>
