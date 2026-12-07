@@ -1178,6 +1178,195 @@
       "color": "#00000000",
       "borderColor": "#00000000",
       "isExpanded": true
+    },
+    {
+      "borderColor": "#FF858283",
+      "color": "#FFBE01",
+      "id": "epx-gr",
+      "isExpanded": true,
+      "name": "Resolution"
+    },
+    {
+      "borderColor": "#00000000",
+      "color": "#27C04F",
+      "id": "epx-gs",
+      "isExpanded": true,
+      "name": "Source"
+    },
+    {
+      "borderColor": "#00000000",
+      "color": "#00000000",
+      "id": "epx-video-tech",
+      "isExpanded": true,
+      "name": "Video Tech"
+    },
+    {
+      "borderColor": "#00000000",
+      "color": "#00000000",
+      "id": "epx-edition",
+      "isExpanded": true,
+      "name": "Edition"
+    },
+    {
+      "borderColor": "#00000000",
+      "color": "#00000000",
+      "id": "epx-video-codec",
+      "isExpanded": true,
+      "name": "Video Codec"
+    },
+    {
+      "borderColor": "#00000000",
+      "color": "#00000000",
+      "id": "epx-audio-tech",
+      "isExpanded": true,
+      "name": "Audio Tech"
+    },
+    {
+      "borderColor": "#00000000",
+      "color": "#00000000",
+      "id": "epx-dv-profile",
+      "isExpanded": true,
+      "name": "Profile"
+    },
+    {
+      "borderColor": "#00000000",
+      "color": "#00000000",
+      "id": "epx-bit-depth",
+      "isExpanded": true,
+      "name": "Bit Depth"
+    },
+    {
+      "borderColor": "#00000000",
+      "color": "#FFD700",
+      "id": "epx-gc",
+      "isExpanded": true,
+      "name": "Channels"
+    },
+    {
+      "borderColor": "#00000000",
+      "color": "#00000000",
+      "id": "epx-fps",
+      "isExpanded": true,
+      "name": "Frame Rate"
+    },
+    {
+      "id": "jelly-source",
+      "name": "Source",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
+      "id": "jelly-resolution",
+      "name": "Resolution",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
+      "id": "jelly-video-tech",
+      "name": "Video Tech",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
+      "id": "jelly-video-codec",
+      "name": "Video Codec",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
+      "id": "jelly-bit-depth",
+      "name": "Bit Depth",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
+      "id": "jelly-audio-tech",
+      "name": "Audio Tech",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
+      "id": "jelly-audio-channels",
+      "name": "Audio Channels",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
+      "id": "new-resolution",
+      "name": "Resolution",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
+      "id": "new-source",
+      "name": "Source",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
+      "id": "new-video-tech",
+      "name": "Video Tech",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
+      "id": "new-edition",
+      "name": "Edition",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
+      "id": "new-video-codec",
+      "name": "Video Codec",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
+      "id": "new-audio-tech",
+      "name": "Audio Tech",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
+      "id": "new-dv-profile",
+      "name": "Profile",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
+      "id": "new-bit-depth",
+      "name": "Bit Depth",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
+      "id": "new-audio-channels",
+      "name": "Audio Channels",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
+    },
+    {
+      "id": "new-fps",
+      "name": "Frame Rate",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
     }
   ]
 }
