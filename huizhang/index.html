@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CatTV 徽章预览 · Classic</title>
+<title>CatTV 徽章预览</title>
 <style>
 :root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#111318;color:#f2f3f5;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 header{padding:26px max(18px,calc((100vw - 1180px)/2));background:linear-gradient(135deg,#20242d,#15171d);border-bottom:1px solid #30343d}
@@ -20,30 +20,32 @@ img{display:block;width:100%;height:58px;object-fit:contain}small{color:#c3c8d1;
 </style>
 </head>
 <body>
-<header><h1>CatTV 徽章预览</h1><p>Classic 经典徽章库 · 透明 SVG · 电影厂牌、媒体规格与奖项系列</p><div class="meta" id="meta">正在加载最新配置…</div></header>
-<nav id="groups"></nav>
-<div class="toolbar"><input id="search" type="search" placeholder="搜索徽章名称 / ID / 关键词"><a href="./classic.json" target="_blank" rel="noopener">查看 classic.json</a></div>
+<header><h1>CatTV 徽章预览</h1><p>透明徽章库 · 媒体规格、电影厂牌与影视奖项</p><div class="meta" id="meta">正在加载最新配置…</div></header>
+<nav id="packs"><button data-pack="xin">Xin 最新版</button><button data-pack="classic">Classic 经典</button><button data-pack="colorful">Colorful 彩色</button><button id="refresh">刷新配置</button></nav><nav id="groups"></nav>
+<div class="toolbar"><input id="search" type="search" placeholder="搜索徽章名称 / ID / 关键词"><button id="sort">最新新增优先</button><a id="json" href="./xin.json" target="_blank" rel="noopener">查看 xin.json</a></div>
 <div id="status"></div><main id="list"></main>
 <script>
-const state={filters:[],group:"all",query:""};
+const state={filters:[],group:"all",query:"",pack:"xin",newest:true};let generation=0;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-fetch("./classic.json?v="+Date.now()).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(data=>{
- state.filters=data.filters||[];
+function load(){const token=++generation;state.filters=[];state.group="all";$("#groups").replaceChildren();$("#list").replaceChildren();$("#status").textContent="";$("#meta").textContent="正在加载最新配置…";const file=state.pack+".json";$("#json").href="./"+file;$("#json").textContent="查看 "+file;document.querySelectorAll("[data-pack]").forEach(b=>b.classList.toggle("active",b.dataset.pack===state.pack));fetch("./"+file+"?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(data=>{
+ if(token!==generation)return;state.filters=data.filters||[];
  const counts=new Map();for(const f of state.filters)counts.set(f.groupId,(counts.get(f.groupId)||0)+1);
  const groupNames=new Map((data.groups||[]).map(g=>[g.id,g.name||g.title||g.id]));
- $("#meta").textContent=state.filters.length+" 条徽章规则 · "+counts.size+" 个分类 · 配置来源 classic.json";
+ $("#meta").textContent=state.filters.length+" 条徽章规则 · "+counts.size+" 个分类 · 配置来源 "+file;
  const nav=$("#groups");
  const add=(id,label,count)=>{const b=document.createElement("button");b.textContent=label+(count==null?"":" · "+count);b.dataset.id=id;if(id==="all")b.classList.add("active");b.onclick=()=>{state.group=id;nav.querySelectorAll("button").forEach(x=>x.classList.toggle("active",x===b));render()};nav.append(b)};
  add("all","全部",state.filters.length);
  for(const [id,count] of counts){add(id,groupNames.get(id)||id,count)}
  render();
-}).catch(e=>{$("#meta").textContent="配置加载失败："+e.message});
+}).catch(e=>{if(token===generation)$("#meta").textContent="配置加载失败："+e.message});}
+const requested=new URLSearchParams(location.search).get("pack");if(["xin","classic","colorful"].includes(requested))state.pack=requested;document.querySelectorAll("[data-pack]").forEach(b=>b.onclick=()=>{state.pack=b.dataset.pack;state.newest=state.pack==="xin";$("#sort").textContent=state.newest?"最新新增优先":"原始顺序";history.replaceState(null,"","?pack="+state.pack);load()});$("#refresh").onclick=load;$("#sort").onclick=()=>{state.newest=!state.newest;$("#sort").textContent=state.newest?"最新新增优先":"原始顺序";render()};state.newest=state.pack==="xin";$("#sort").textContent=state.newest?"最新新增优先":"原始顺序";load();
 $("#search").addEventListener("input",e=>{state.query=e.target.value.trim().toLowerCase();render()});
 function render(){
  const list=$("#list");list.replaceChildren();
  const arr=state.filters.filter(f=>(state.group==="all"||f.groupId===state.group)&&(!state.query||[f.name,f.id,f.groupId,f.pattern].join(" ").toLowerCase().includes(state.query)));
  $("#status").textContent="显示 "+arr.length+" / "+state.filters.length+" 个徽章";
+ if(state.newest)arr.reverse();
  for(const f of arr){
   const card=document.createElement("article"),img=document.createElement("img"),name=document.createElement("small"),id=document.createElement("span");
   img.loading="lazy";img.src=f.imageURL||"";img.alt=f.name||f.id;img.onerror=()=>{img.style.display="none";name.textContent=(f.name||f.id)+"（图片加载失败）"};
