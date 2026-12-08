@@ -1,0 +1,35 @@
+{
+  "note": "Brand marks for identification only; rights remain with respective owners. Source library MIT does not grant trademark rights.",
+  "assets": [
+    {
+      "name": "Walt Disney Pictures",
+      "source": "https://github.com/GLINCKER/thesvg/blob/main/public/icons/disney/default.svg",
+      "bytes": 3138
+    },
+    {
+      "name": "DreamWorks Pictures",
+      "source": "https://github.com/GLINCKER/thesvg/blob/main/public/icons/dreamworks/default.svg",
+      "bytes": 14487
+    },
+    {
+      "name": "Marvel Studios",
+      "source": "https://github.com/GLINCKER/thesvg/blob/main/public/icons/marvel-studios/default.svg",
+      "bytes": 5905
+    },
+    {
+      "name": "Paramount Pictures",
+      "source": "https://github.com/GLINCKER/thesvg/blob/main/public/icons/paramount-pictures/default.svg",
+      "bytes": 15476
+    },
+    {
+      "name": "Pixar Animation Studios",
+      "source": "https://github.com/GLINCKER/thesvg/blob/main/public/icons/pixar/default.svg",
+      "bytes": 17524
+    },
+    {
+      "name": "Warner Bros.",
+      "source": "https://github.com/GLINCKER/thesvg/blob/main/public/icons/warner-bros/default.svg",
+      "bytes": 6021
+    }
+  ]
+}
