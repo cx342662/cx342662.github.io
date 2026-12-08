@@ -1,0 +1,1 @@
+V28: independently designed unofficial transparent SVG badges for Golden Harvest, Shaw Brothers and Mandarin Films. Not official logo reproductions. No background rectangle. Client rendering not tested.
