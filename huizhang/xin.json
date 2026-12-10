@@ -8720,7 +8720,7 @@
       "groupId": "film-studio",
       "name": "Original Force",
       "pattern": "(?i)(?:^|[^a-z0-9])(?:Original[ ._-]+Force|原力动画)(?![a-z0-9])",
-      "imageURL": "https://cx342662.github.io/huizhang/xin-assets/v29-original-force.svg?v=30",
+      "imageURL": "https://cx342662.github.io/huizhang/xin-assets/v29-original-force.svg?v=31",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
       "textColor": "#00000000",
