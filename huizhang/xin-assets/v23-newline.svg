@@ -1,1 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="150" height="52" viewBox="0 0 150 52" font-family="Arial,sans-serif"><path d="M5 45h140M67 7h16" stroke="#a8d5ff" stroke-width="1.5"/><text x="75" y="27" text-anchor="middle" font-weight="900" font-size="29" fill="#a8d5ff">NEW LINE</text><text x="75" y="40" text-anchor="middle" font-weight="700" font-size="10" letter-spacing="1" fill="#fff">CINEMA</text></svg>
+<svg width="180" height="52" viewBox="0 0 180 52" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <clipPath id="clipPath1">
+            <path fill="#000000" stroke="none" d="M 0 0 L 156 0 L 156 52 L 0 52 Z"/>
+        </clipPath>
+    </defs>
+    <g transform="matrix(1 0 0 1 11 0)">
+        <g clip-path="url(#clipPath1)">
+            <g transform="matrix(0.97437006 -0.22495106 0.22495106 0.97437006 -5.2592387 5.840252)">
+                <path fill="#fffefa" stroke="none" d="M 6 10 L 39 10 L 39 42 L 6 42 Z"/>
+                <path fill="#101524" stroke="none" d="M 11 15 L 34 15 L 34 37 L 11 37 Z"/>
+                <path fill="#fffefa" stroke="none" d="M 5 6 L 9 6 L 9 12 L 5 12 Z"/>
+                <path fill="#fffefa" stroke="none" d="M 5 40 L 9 40 L 9 46 L 5 46 Z"/>
+                <path fill="#fffefa" stroke="none" d="M 14 6 L 18 6 L 18 12 L 14 12 Z"/>
+                <path fill="#fffefa" stroke="none" d="M 14 40 L 18 40 L 18 46 L 14 46 Z"/>
+                <path fill="#fffefa" stroke="none" d="M 23 6 L 27 6 L 27 12 L 23 12 Z"/>
+                <path fill="#fffefa" stroke="none" d="M 23 40 L 27 40 L 27 46 L 23 46 Z"/>
+                <path fill="#fffefa" stroke="none" d="M 32 6 L 36 6 L 36 12 L 32 12 Z"/>
+                <path fill="#fffefa" stroke="none" d="M 32 40 L 36 40 L 36 46 L 32 46 Z"/>
+            </g>
+            <g transform="matrix(0.2767411 0 0 0.32889438 47.36493 39)">
+                <path fill="#fffefa" stroke="none" d="M 32.8 -79.1 L 50 -79.1 L 50 0 L 32 0 L 21.3 -35.9 L 21.3 0 L 4.1 0 L 4.1 -79.1 L 21.3 -79.1 L 32.8 -43.5 L 32.8 -79.1 Z M 62.300003 0 L 62.300003 -79.1 L 96.5 -79.1 L 96.5 -63.2 L 82.8 -63.2 L 82.8 -48.2 L 95.7 -48.2 L 95.7 -33.2 L 82.8 -33.2 L 82.8 -15.8 L 97.9 -15.8 L 97.9 0 L 62.300003 0 Z M 165.2 -79.1 L 185.1 -79.1 L 176 0 L 150.3 0 Q 146.8 -18.2 144.1 -41.4 L 144.1 -41.4 Q 142.9 -31.500002 138.4 0 L 138.4 0 L 112.9 0 L 103.7 -79.1 L 123.7 -79.1 L 125.80001 -51.5 L 127.90001 -24.9 Q 129 -45.5 133.6 -79.1 L 133.6 -79.1 L 155 -79.1 Q 155.4 -75.6 157.2 -53 L 157.2 -53 L 159.5 -22.9 Q 161.2 -51.6 165.2 -79.1 L 165.2 -79.1 Z M 214.9 -79.1 L 235.4 -79.1 L 235.4 -15.8 L 247.9 -15.8 L 247.9 0 L 214.9 0 L 214.9 -79.1 Z M 256.9 -79.1 L 277.5 -79.1 L 277.5 0 L 256.9 0 L 256.9 -79.1 Z M 318.4 -79.1 L 335.6 -79.1 L 335.6 0 L 317.6 0 L 306.9 -35.9 L 306.9 0 L 289.7 0 L 289.7 -79.1 L 306.9 -79.1 L 318.4 -43.5 L 318.4 -79.1 Z M 347.9 0 L 347.9 -79.1 L 382.2 -79.1 L 382.2 -63.2 L 368.39996 -63.2 L 368.39996 -48.2 L 381.3 -48.2 L 381.3 -33.2 L 368.39996 -33.2 L 368.39996 -15.8 L 383.5 -15.8 L 383.5 0 L 347.9 0 Z"/>
+            </g>
+        </g>
+    </g>
+</svg>
