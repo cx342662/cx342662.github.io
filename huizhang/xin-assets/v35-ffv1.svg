@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="64" viewBox="0 0 240 64"><title>CatTV original badge — FFV1</title><path d="M8 7H232V57H8Z" fill="none" stroke="#a8c9ef" stroke-width="1.5"/><path d="M8 7H14V57H8Z" fill="#a8c9ef"/><text x="124" y="31" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="27" fill="#fff">FFV1</text><text x="124" y="47" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="1" fill="#a8c9ef">LOSSLESS CODEC</text></svg>
+<svg width="102" height="52" viewBox="0 0 102 52" xmlns="http://www.w3.org/2000/svg">
+    <defs/>
+    <g opacity="0.73" transform="matrix(1 0 0 1 0.4 1.3)">
+        <path fill="#0f1219" stroke="#10131a" stroke-width="1.6" d="M 3 16 L 3 3 L 13 3 L 13 6 L 6 6 L 6 16 Z M 99 36 L 99 49 L 89 49 L 89 46 L 96 46 L 96 36 Z"/>
+        <g transform="matrix(0.2846641 0 0 0.35712945 12.887259 39)">
+            <path fill="#0f1219" stroke="#10131a" stroke-width="1.6" d="M 7.4 0 L 7.4 -71.6 L 62.1 -71.6 L 62.1 -56.2 L 29.6 -56.2 L 29.6 -43.699997 L 57.4 -43.699997 L 57.4 -29.2 L 29.6 -29.2 L 29.6 0 L 7.4 0 Z M 74.1 0 L 74.1 -71.6 L 128.8 -71.6 L 128.8 -56.2 L 96.3 -56.2 L 96.3 -43.699997 L 124.09999 -43.699997 L 124.09999 -29.2 L 96.3 -29.2 L 96.3 0 L 74.1 0 Z M 160.7 0 L 133.6 -71.6 L 156.8 -71.6 L 172.90001 -20.1 L 188.8 -71.6 L 211.2 -71.6 L 184.70001 0 L 160.7 0 Z M 243.89998 -72.8 L 260.4 -72.8 L 260.4 0 L 240.19998 0 L 240.19998 -47.699997 Q 235.4 -44 230.79999 -41.7 Q 226.2 -39.4 219.3 -37.3 L 219.3 -37.3 L 219.3 -53.6 Q 229.5 -56.900005 235.09999 -61.5 Q 240.70001 -66.1 243.89998 -72.8 L 243.89998 -72.8 Z"/>
+        </g>
+    </g>
+    <path fill="#dfa8ff" stroke="none" d="M 3 16 L 3 3 L 13 3 L 13 6 L 6 6 L 6 16 Z M 99 36 L 99 49 L 89 49 L 89 46 L 96 46 L 96 36 Z"/>
+    <g transform="matrix(0.2846641 0 0 0.35712945 12.887259 39)">
+        <path fill="#fffefa" stroke="none" d="M 7.4 0 L 7.4 -71.6 L 62.1 -71.6 L 62.1 -56.2 L 29.6 -56.2 L 29.6 -43.699997 L 57.4 -43.699997 L 57.4 -29.2 L 29.6 -29.2 L 29.6 0 L 7.4 0 Z M 74.1 0 L 74.1 -71.6 L 128.8 -71.6 L 128.8 -56.2 L 96.3 -56.2 L 96.3 -43.699997 L 124.09999 -43.699997 L 124.09999 -29.2 L 96.3 -29.2 L 96.3 0 L 74.1 0 Z M 160.7 0 L 133.6 -71.6 L 156.8 -71.6 L 172.90001 -20.1 L 188.8 -71.6 L 211.2 -71.6 L 184.70001 0 L 160.7 0 Z M 243.89998 -72.8 L 260.4 -72.8 L 260.4 0 L 240.19998 0 L 240.19998 -47.699997 Q 235.4 -44 230.79999 -41.7 Q 226.2 -39.4 219.3 -37.3 L 219.3 -37.3 L 219.3 -53.6 Q 229.5 -56.900005 235.09999 -61.5 Q 240.70001 -66.1 243.89998 -72.8 L 243.89998 -72.8 Z"/>
+    </g>
+</svg>
