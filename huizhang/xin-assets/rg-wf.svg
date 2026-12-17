@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="112" height="52" viewBox="0 0 112 52"><path d="m18 9 13 8v17l-13 9-13-9V17Z" fill="none" stroke="#f4a66e" stroke-width="2.5"/><path d="m12 26 4 4 8-9" fill="none" stroke="#f4a66e" stroke-width="2.5"/><text x="39" y="29" font-family="Arial,sans-serif" font-weight="900" font-size="25" fill="white">WF</text><path d="M39 35H107" stroke="#f4a66e" stroke-width="1.5"/><text x="39" y="46" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#f4a66e">STUDIO</text></svg>
+<svg width="74" height="52" viewBox="0 0 74 52" xmlns="http://www.w3.org/2000/svg">
+    <defs/>
+    <g opacity="0.68" transform="matrix(1 0 0 1 0.4 1.4)">
+        <g transform="matrix(0.37791556 0 0 0.39887172 3.282108 39)">
+            <path fill="#0f1219" stroke="#10131a" stroke-width="1.6" d="M 90.50001 -72.7 L 109.6 -72.7 L 90 0 L 69.3 0 L 56.300003 -47.4 L 43.6 0 L 22.8 0 L 3.2 -72.7 L 22.8 -72.7 L 34 -22.7 L 47.4 -72.7 L 66.1 -72.7 L 78.8 -22.7 L 90.50001 -72.7 Z M 175.2 -72.7 L 175.2 -58.6 L 141.8 -58.6 L 141.8 -45.099995 L 172.8 -45.099995 L 172.8 -31.1 L 141.8 -31.1 L 141.8 0 L 123.1 0 L 123.1 -72.7 L 175.2 -72.7 Z"/>
+        </g>
+        <path fill="#0f1219" stroke="#10131a" stroke-width="1.6" d="M 5 43 L 69 43 L 63 46 L 5 46 Z"/>
+    </g>
+    <g transform="matrix(0.37791556 0 0 0.39887172 3.282108 39)">
+        <path fill="#fffefa" stroke="none" d="M 90.50001 -72.7 L 109.6 -72.7 L 90 0 L 69.3 0 L 56.300003 -47.4 L 43.6 0 L 22.8 0 L 3.2 -72.7 L 22.8 -72.7 L 34 -22.7 L 47.4 -72.7 L 66.1 -72.7 L 78.8 -22.7 L 90.50001 -72.7 Z M 175.2 -72.7 L 175.2 -58.6 L 141.8 -58.6 L 141.8 -45.099995 L 172.8 -45.099995 L 172.8 -31.1 L 141.8 -31.1 L 141.8 0 L 123.1 0 L 123.1 -72.7 L 175.2 -72.7 Z"/>
+    </g>
+    <path fill="#ffd475" stroke="none" d="M 5 43 L 69 43 L 63 46 L 5 46 Z"/>
+</svg>
