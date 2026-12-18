@@ -170,7 +170,7 @@
     },
     {
       "id": "genre",
-      "name": "类型",
+      "name": "影视类型",
       "color": "#00000000",
       "borderColor": "#00000000",
       "isExpanded": true
@@ -10494,95 +10494,403 @@
       "type": "filter"
     },
     {
-      "id": "v46-genre-1",
+      "id": "genre_drama",
       "groupId": "genre",
-      "name": "武侠",
-      "pattern": "(?i)(?:(?:类型|题材|分类|genre)[ ：:._-]*(?:武侠)(?![配语字])|[【「](?:武侠)[】」]|武侠片)",
-      "imageURL": "https://cx342662.github.io/huizhang/xin-assets/v46-genre-1.svg?v=46",
+      "name": "剧情",
+      "pattern": "^(剧情|Drama|劇情)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/drama.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
       "textColor": "#00000000",
       "tagStyle": "filled and bordered",
       "isEnabled": true,
-      "type": "filter"
+      "type": "filter",
+      "aliases": [
+        "Drama",
+        "劇情"
+      ]
     },
     {
-      "id": "v46-genre-2",
+      "id": "genre_action",
+      "groupId": "genre",
+      "name": "动作",
+      "pattern": "^(动作|Action|動作)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/action.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Action",
+        "動作"
+      ]
+    },
+    {
+      "id": "genre_romance",
+      "groupId": "genre",
+      "name": "爱情",
+      "pattern": "^(爱情|Romance|愛情)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/romance.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Romance",
+        "愛情"
+      ]
+    },
+    {
+      "id": "genre_comedy",
+      "groupId": "genre",
+      "name": "喜剧",
+      "pattern": "^(喜剧|Comedy|喜劇)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/comedy.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Comedy",
+        "喜劇"
+      ]
+    },
+    {
+      "id": "genre_scifi",
       "groupId": "genre",
       "name": "科幻",
-      "pattern": "(?i)(?:(?:类型|题材|分类|genre)[ ：:._-]*(?:科幻)(?![配语字])|[【「](?:科幻)[】」]|科幻片)",
-      "imageURL": "https://cx342662.github.io/huizhang/xin-assets/v46-genre-2.svg?v=46",
+      "pattern": "(?i)(?:^(科幻|Science Fiction|Sci-Fi|SciFi|科幻片)$|(?:(?:类型|题材|分类|genre)[ ：:._-]*(?:科幻)(?![配语字])|[【「](?:科幻)[】」]|科幻片))",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/scifi.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
       "textColor": "#00000000",
       "tagStyle": "filled and bordered",
       "isEnabled": true,
-      "type": "filter"
+      "type": "filter",
+      "aliases": [
+        "Science Fiction",
+        "Sci-Fi",
+        "SciFi",
+        "科幻片"
+      ]
     },
     {
-      "id": "v46-genre-3",
+      "id": "genre_animation",
+      "groupId": "genre",
+      "name": "动画",
+      "pattern": "^(动画|Animation|動畫|动漫|動漫)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/animation.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Animation",
+        "動畫",
+        "动漫",
+        "動漫"
+      ]
+    },
+    {
+      "id": "genre_mystery",
       "groupId": "genre",
       "name": "悬疑",
-      "pattern": "(?i)(?:(?:类型|题材|分类|genre)[ ：:._-]*(?:悬疑)(?![配语字])|[【「](?:悬疑)[】」]|悬疑片)",
-      "imageURL": "https://cx342662.github.io/huizhang/xin-assets/v46-genre-3.svg?v=46",
+      "pattern": "(?i)(?:^(悬疑|Mystery|懸疑)$|(?:(?:类型|题材|分类|genre)[ ：:._-]*(?:悬疑)(?![配语字])|[【「](?:悬疑)[】」]|悬疑片))",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/mystery.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
       "textColor": "#00000000",
       "tagStyle": "filled and bordered",
       "isEnabled": true,
-      "type": "filter"
+      "type": "filter",
+      "aliases": [
+        "Mystery",
+        "懸疑"
+      ]
     },
     {
-      "id": "v46-genre-4",
-      "groupId": "genre",
-      "name": "恐怖",
-      "pattern": "(?i)(?:(?:类型|题材|分类|genre)[ ：:._-]*(?:恐怖)(?![配语字])|[【「](?:恐怖)[】」]|恐怖片)",
-      "imageURL": "https://cx342662.github.io/huizhang/xin-assets/v46-genre-4.svg?v=46",
-      "tagColor": "#00000000",
-      "borderColor": "#00000000",
-      "textColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "isEnabled": true,
-      "type": "filter"
-    },
-    {
-      "id": "v46-genre-5",
+      "id": "genre_crime",
       "groupId": "genre",
       "name": "犯罪",
-      "pattern": "(?i)(?:(?:类型|题材|分类|genre)[ ：:._-]*(?:犯罪)(?![配语字])|[【「](?:犯罪)[】」]|犯罪片)",
-      "imageURL": "https://cx342662.github.io/huizhang/xin-assets/v46-genre-5.svg?v=46",
+      "pattern": "(?i)(?:^(犯罪|Crime)$|(?:(?:类型|题材|分类|genre)[ ：:._-]*(?:犯罪)(?![配语字])|[【「](?:犯罪)[】」]|犯罪片))",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/crime.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
       "textColor": "#00000000",
       "tagStyle": "filled and bordered",
       "isEnabled": true,
-      "type": "filter"
+      "type": "filter",
+      "aliases": [
+        "Crime"
+      ]
     },
     {
-      "id": "v46-genre-6",
+      "id": "genre_thriller",
       "groupId": "genre",
-      "name": "灾难",
-      "pattern": "(?i)(?:(?:类型|题材|分类|genre)[ ：:._-]*(?:灾难)(?![配语字])|[【「](?:灾难)[】」]|灾难片)",
-      "imageURL": "https://cx342662.github.io/huizhang/xin-assets/v46-genre-6.svg?v=46",
+      "name": "惊悚",
+      "pattern": "^(惊悚|Thriller|驚悚)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/thriller.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
       "textColor": "#00000000",
       "tagStyle": "filled and bordered",
       "isEnabled": true,
-      "type": "filter"
+      "type": "filter",
+      "aliases": [
+        "Thriller",
+        "驚悚"
+      ]
     },
     {
-      "id": "v46-genre-7",
+      "id": "genre_horror",
+      "groupId": "genre",
+      "name": "恐怖",
+      "pattern": "(?i)(?:^(恐怖|Horror)$|(?:(?:类型|题材|分类|genre)[ ：:._-]*(?:恐怖)(?![配语字])|[【「](?:恐怖)[】」]|恐怖片))",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/horror.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Horror"
+      ]
+    },
+    {
+      "id": "genre_fantasy",
+      "groupId": "genre",
+      "name": "奇幻",
+      "pattern": "^(奇幻|Fantasy)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/fantasy.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "genre_adventure",
+      "groupId": "genre",
+      "name": "冒险",
+      "pattern": "^(冒险|Adventure|冒險)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/adventure.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Adventure",
+        "冒險"
+      ]
+    },
+    {
+      "id": "genre_war",
       "groupId": "genre",
       "name": "战争",
-      "pattern": "(?i)(?:(?:类型|题材|分类|genre)[ ：:._-]*(?:战争)(?![配语字])|[【「](?:战争)[】」]|战争片)",
-      "imageURL": "https://cx342662.github.io/huizhang/xin-assets/v46-genre-7.svg?v=46",
+      "pattern": "(?i)(?:^(战争|War|戰爭)$|(?:(?:类型|题材|分类|genre)[ ：:._-]*(?:战争)(?![配语字])|[【「](?:战争)[】」]|战争片))",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/war.png",
       "tagColor": "#00000000",
       "borderColor": "#00000000",
       "textColor": "#00000000",
       "tagStyle": "filled and bordered",
       "isEnabled": true,
-      "type": "filter"
+      "type": "filter",
+      "aliases": [
+        "War",
+        "戰爭"
+      ]
+    },
+    {
+      "id": "genre_history",
+      "groupId": "genre",
+      "name": "历史",
+      "pattern": "^(历史|History|歷史)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/history.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "History",
+        "歷史"
+      ]
+    },
+    {
+      "id": "genre_family",
+      "groupId": "genre",
+      "name": "家庭",
+      "pattern": "^(家庭|Family)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/family.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Family"
+      ]
+    },
+    {
+      "id": "genre_music",
+      "groupId": "genre",
+      "name": "音乐",
+      "pattern": "^(音乐|Music|音樂)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/music.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Music",
+        "音樂"
+      ]
+    },
+    {
+      "id": "genre_documentary",
+      "groupId": "genre",
+      "name": "纪录",
+      "pattern": "^(纪录|Documentary|紀錄|纪录片|紀錄片|記錄片|记录片)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/documentary.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Documentary",
+        "紀錄",
+        "纪录片",
+        "紀錄片",
+        "記錄片",
+        "记录片"
+      ]
+    },
+    {
+      "id": "genre_western",
+      "groupId": "genre",
+      "name": "西部",
+      "pattern": "^(西部|Western)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/western.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Western"
+      ]
+    },
+    {
+      "id": "genre_costume",
+      "groupId": "genre",
+      "name": "古装",
+      "pattern": "^(古装|Costume|古裝)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/costume.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Costume",
+        "古裝"
+      ]
+    },
+    {
+      "id": "genre_wuxia",
+      "groupId": "genre",
+      "name": "武侠",
+      "pattern": "(?i)(?:^(武侠|Wuxia|武俠|Wu Xia)$|(?:(?:类型|题材|分类|genre)[ ：:._-]*(?:武侠)(?![配语字])|[【「](?:武侠)[】」]|武侠片))",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/wuxia.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Wuxia",
+        "武俠",
+        "Wu Xia"
+      ]
+    },
+    {
+      "id": "genre_variety",
+      "groupId": "genre",
+      "name": "综艺",
+      "pattern": "^(综艺|Variety|綜藝|Variety Show)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/variety.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Variety",
+        "綜藝",
+        "Variety Show"
+      ]
+    },
+    {
+      "id": "genre_reality",
+      "groupId": "genre",
+      "name": "真人秀",
+      "pattern": "^(真人秀|Reality|Reality TV|Reality Show|實境秀|实境秀)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/reality.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Reality",
+        "Reality TV",
+        "Reality Show",
+        "實境秀",
+        "实境秀"
+      ]
+    },
+    {
+      "id": "genre_disaster",
+      "groupId": "genre",
+      "name": "灾难",
+      "pattern": "(?i)(?:^(灾难|Disaster|災難)$|(?:(?:类型|题材|分类|genre)[ ：:._-]*(?:灾难)(?![配语字])|[【「](?:灾难)[】」]|灾难片))",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/disaster.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Disaster",
+        "災難"
+      ]
     },
     {
       "id": "v46-region-1",
