@@ -10893,6 +10893,283 @@
       ]
     },
     {
+      "id": "genre_urban",
+      "groupId": "genre",
+      "name": "都市",
+      "pattern": "(?i)^(都市|Urban)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/urban.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Urban"
+      ]
+    },
+    {
+      "id": "genre_legal",
+      "groupId": "genre",
+      "name": "律政",
+      "pattern": "(?i)^(律政|Legal|Legal Drama)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/legal.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Legal",
+        "Legal Drama"
+      ]
+    },
+    {
+      "id": "genre_medical",
+      "groupId": "genre",
+      "name": "医疗",
+      "pattern": "(?i)^(医疗|醫療|Medical|Medical Drama)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/medical.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "醫療",
+        "Medical",
+        "Medical Drama"
+      ]
+    },
+    {
+      "id": "genre_time_travel",
+      "groupId": "genre",
+      "name": "穿越",
+      "pattern": "(?i)^(穿越|Time Travel|時空穿越)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/time-travel.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Time Travel",
+        "時空穿越"
+      ]
+    },
+    {
+      "id": "genre_workplace",
+      "groupId": "genre",
+      "name": "职场",
+      "pattern": "(?i)^(职场|職場|Workplace)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/workplace.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "職場",
+        "Workplace"
+      ]
+    },
+    {
+      "id": "genre_musical",
+      "groupId": "genre",
+      "name": "歌舞",
+      "pattern": "(?i)^(歌舞|Musical)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/musical.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "Musical"
+      ]
+    },
+    {
+      "id": "genre_concert",
+      "groupId": "genre",
+      "name": "演唱会",
+      "pattern": "(?i)^(演唱会|演唱會|Concert)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/concert.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "演唱會",
+        "Concert"
+      ]
+    },
+    {
+      "id": "genre_road_movie",
+      "groupId": "genre",
+      "name": "公路",
+      "pattern": "(?i)^(公路|公路片|Road Movie)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/road-movie.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "公路片",
+        "Road Movie"
+      ]
+    },
+    {
+      "id": "genre_film_noir",
+      "groupId": "genre",
+      "name": "黑色电影",
+      "pattern": "(?i)^(黑色电影|黑色電影|Film Noir|Film-Noir)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/film-noir.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "黑色電影",
+        "Film Noir",
+        "Film-Noir"
+      ]
+    },
+    {
+      "id": "genre_cyberpunk",
+      "groupId": "genre",
+      "name": "赛博朋克",
+      "pattern": "(?i)^(赛博朋克|賽博朋克|Cyberpunk|Cyber Punk)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/cyberpunk.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "賽博朋克",
+        "Cyberpunk",
+        "Cyber Punk"
+      ]
+    },
+    {
+      "id": "genre_romantic_comedy",
+      "groupId": "genre",
+      "name": "浪漫喜剧",
+      "pattern": "(?i)^(浪漫喜剧|浪漫喜劇|Romantic Comedy|Rom-Com|Romcom)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/romantic-comedy.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "浪漫喜劇",
+        "Romantic Comedy",
+        "Rom-Com",
+        "Romcom"
+      ]
+    },
+    {
+      "id": "genre_dark_comedy",
+      "groupId": "genre",
+      "name": "黑色喜剧",
+      "pattern": "(?i)^(黑色喜剧|黑色喜劇|Dark Comedy|Black Comedy)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/dark-comedy.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "黑色喜劇",
+        "Dark Comedy",
+        "Black Comedy"
+      ]
+    },
+    {
+      "id": "genre_space_opera",
+      "groupId": "genre",
+      "name": "太空歌剧",
+      "pattern": "(?i)^(太空歌剧|太空歌劇|Space Opera)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/space-opera.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "太空歌劇",
+        "Space Opera"
+      ]
+    },
+    {
+      "id": "genre_superhero",
+      "groupId": "genre",
+      "name": "超级英雄",
+      "pattern": "(?i)^(超级英雄|超級英雄|Superhero|Super Hero)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/superhero.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "超級英雄",
+        "Superhero",
+        "Super Hero"
+      ]
+    },
+    {
+      "id": "genre_true_crime",
+      "groupId": "genre",
+      "name": "真实犯罪",
+      "pattern": "(?i)^(真实犯罪|真實犯罪|True Crime)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/true-crime.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "真實犯罪",
+        "True Crime"
+      ]
+    },
+    {
+      "id": "genre_magical_realism",
+      "groupId": "genre",
+      "name": "魔幻现实主义",
+      "pattern": "(?i)^(魔幻现实主义|魔幻現實主義|Magical Realism)$",
+      "imageURL": "https://cx342662.github.io/huizhang/genre/magical-realism.png",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "isEnabled": true,
+      "type": "filter",
+      "aliases": [
+        "魔幻現實主義",
+        "Magical Realism"
+      ]
+    },
+    {
       "id": "v46-region-1",
       "groupId": "region",
       "name": "中国大陆",
