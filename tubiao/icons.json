@@ -1,0 +1,53 @@
+{
+  "name": "CatTV",
+  "icons": [
+    {
+      "name": "下载",
+      "url": "https://cx342662.github.io/tubiao/icons/%E4%B8%8B%E8%BD%BD.png"
+    },
+    {
+      "name": "剧集",
+      "url": "https://cx342662.github.io/tubiao/icons/%E5%89%A7%E9%9B%86.png"
+    },
+    {
+      "name": "历史",
+      "url": "https://cx342662.github.io/tubiao/icons/%E5%8E%86%E5%8F%B2.png"
+    },
+    {
+      "name": "搜索",
+      "url": "https://cx342662.github.io/tubiao/icons/%E6%90%9C%E7%B4%A2.png"
+    },
+    {
+      "name": "播放",
+      "url": "https://cx342662.github.io/tubiao/icons/%E6%92%AD%E6%94%BE.png"
+    },
+    {
+      "name": "收藏",
+      "url": "https://cx342662.github.io/tubiao/icons/%E6%94%B6%E8%97%8F.png"
+    },
+    {
+      "name": "服务器",
+      "url": "https://cx342662.github.io/tubiao/icons/%E6%9C%8D%E5%8A%A1%E5%99%A8.png"
+    },
+    {
+      "name": "本地",
+      "url": "https://cx342662.github.io/tubiao/icons/%E6%9C%AC%E5%9C%B0.png"
+    },
+    {
+      "name": "电影",
+      "url": "https://cx342662.github.io/tubiao/icons/%E7%94%B5%E5%BD%B1.png"
+    },
+    {
+      "name": "直播",
+      "url": "https://cx342662.github.io/tubiao/icons/%E7%9B%B4%E6%92%AD.png"
+    },
+    {
+      "name": "音乐",
+      "url": "https://cx342662.github.io/tubiao/icons/%E9%9F%B3%E4%B9%90.png"
+    },
+    {
+      "name": "首页",
+      "url": "https://cx342662.github.io/tubiao/icons/%E9%A6%96%E9%A1%B5.png"
+    }
+  ]
+}
